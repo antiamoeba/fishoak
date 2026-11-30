@@ -1,5 +1,53 @@
 [
   {
+    "start_date": "2026-11-23T00:00:00",
+    "end_date": "2026-11-27T00:00:00",
+    "location": "Lake Del Valle (Alameda)",
+    "amount": 750,
+    "source": "EBRPD",
+    "species": "Mt. Lassen Trout"
+  },
+  {
+    "start_date": "2026-11-23T00:00:00",
+    "end_date": "2026-11-27T00:00:00",
+    "location": "Lake Del Valle (Alameda)",
+    "amount": 250,
+    "source": "EBRPD",
+    "species": "Lightning Trout"
+  },
+  {
+    "start_date": "2026-11-23T00:00:00",
+    "end_date": "2026-11-27T00:00:00",
+    "location": "shadowcliffs",
+    "amount": 750,
+    "source": "EBRPD",
+    "species": "Mt. Lassen Trout"
+  },
+  {
+    "start_date": "2026-11-23T00:00:00",
+    "end_date": "2026-11-27T00:00:00",
+    "location": "shadowcliffs",
+    "amount": 250,
+    "source": "EBRPD",
+    "species": "Lightning Trout"
+  },
+  {
+    "start_date": "2026-11-23T00:00:00",
+    "end_date": "2026-11-27T00:00:00",
+    "location": "quarry-lakes",
+    "amount": 1000,
+    "source": "EBRPD",
+    "species": "Mt. Lassen Trout"
+  },
+  {
+    "start_date": "2026-11-23T00:00:00",
+    "end_date": "2026-11-27T00:00:00",
+    "location": "Lake Temescal (Alameda)",
+    "amount": 1000,
+    "source": "EBRPD",
+    "species": "Mt. Lassen Trout"
+  },
+  {
     "start_date": "2026-11-18T00:00:00",
     "end_date": "2026-11-18T00:00:00",
     "location": "los-vaqueros",
@@ -142,38 +190,6 @@
     "amount": 1000,
     "source": "CCWD",
     "species": "trout"
-  },
-  {
-    "start_date": "2026-11-02T00:00:00",
-    "end_date": "2026-11-06T00:00:00",
-    "location": "Lake Del Valle (Alameda)",
-    "amount": 1000,
-    "source": "EBRPD",
-    "species": "Mt. Lassen Trout"
-  },
-  {
-    "start_date": "2026-11-02T00:00:00",
-    "end_date": "2026-11-06T00:00:00",
-    "location": "shadowcliffs",
-    "amount": 1000,
-    "source": "EBRPD",
-    "species": "Mt. Lassen Trout"
-  },
-  {
-    "start_date": "2026-11-02T00:00:00",
-    "end_date": "2026-11-06T00:00:00",
-    "location": "quarry-lakes",
-    "amount": 1000,
-    "source": "EBRPD",
-    "species": "Mt. Lassen Trout"
-  },
-  {
-    "start_date": "2026-11-02T00:00:00",
-    "end_date": "2026-11-06T00:00:00",
-    "location": "Lake Temescal (Alameda)",
-    "amount": 1000,
-    "source": "EBRPD",
-    "species": "Mt. Lassen Trout"
   },
   {
     "start_date": "2026-11-01T00:00:00",
