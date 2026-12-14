@@ -101,17 +101,35 @@ def get_ebrpd():
     print(f"EBRPD stocking: {stocking_data}")
     return stocking_data
 
-def get_dfg():
+def get_dfg(curl=False):
     with open(os.path.join(rel_path, "dfg_aliases.json"), "r") as f:
         dfg_aliases = json.load(f)
-    # The command and its arguments should be passed as a list for safety
-    command = "curl \"https://nrm.dfg.ca.gov/fishplants/publicplantsearch?Params.Regions=R3&Params.Counties=1&Params.Counties=7&Params.Counties=21&Params.Counties=28&Params.Counties=38&Params.Counties=41&Params.Counties=43&Params.Counties=44&Params.Counties=48&Params.Counties=49&RegionCountyMappings=&Params.PlantTimeFrame=1&submit=Search\""
-    
-    try:
-        dfg_html = subprocess.run(command, capture_output=True, text=True, check=True, encoding='utf-8', shell=True).stdout
-    except subprocess.CalledProcessError as e:
-        print("DFG curl command failed with error:", e.stderr)
-        return []
+
+    url = "https://nrm.dfg.ca.gov/fishplants/publicplantsearch?Params.Regions=R3&Params.Counties=1&Params.Counties=7&Params.Counties=21&Params.Counties=28&Params.Counties=34&Params.Counties=38&Params.Counties=39&Params.Counties=41&Params.Counties=43&Params.Counties=44&Params.Counties=48&Params.Counties=49&Params.Counties=57&RegionCountyMappings=&Params.PlantTimeFrame=1&Params.StartDate=&Params.EndDate=&submit=Search"
+    if curl:
+        # The command and its arguments should be passed as a list for safety
+        command = f"curl \"{url}\""
+        
+        try:
+            dfg_html = subprocess.run(command, capture_output=True, text=True, check=True, encoding='utf-8', shell=True).stdout
+        except subprocess.CalledProcessError as e:
+            print("DFG curl command failed with error:", e.stderr)
+            return []
+    else:
+        # use playwright (need to wait for javascript to load)
+        from playwright.sync_api import sync_playwright
+
+        with sync_playwright() as p:
+            browser = p.chromium.launch(headless=True)
+            page = browser.new_page()
+            
+            # Wait until there are no network connections for at least 500ms
+            page.goto(url, wait_until="networkidle")
+            
+            # Optional: Wait for a specific dynamic element to appear
+            # page.wait_for_selector(".dynamic-content")
+            
+            dfg_html = page.content()
     soup = BeautifulSoup(dfg_html, 'lxml')
     
     table_id = "fishPlantsExternal"
@@ -120,23 +138,26 @@ def get_dfg():
     if stocking_table:
         stocking_entries = stocking_table.tbody.find_all("tr")
         stocking_data = []
+        print(f"{stocking_entries=}")
         for stocking_entry in stocking_entries:
             stocking_entry_cells = stocking_entry.find_all("td")
             stocking_date_str = str(stocking_entry_cells[0].string).strip()
             start_date_str, end_date_str = stocking_date_str.split("-")
-            start_date = datetime.strptime(start_date_str, '%m/%d/%Y')
-            end_date = datetime.strptime(end_date_str, '%m/%d/%Y')
+            start_date = datetime.strptime(start_date_str, '%m/%d/%y')
+            end_date = datetime.strptime(end_date_str, '%m/%d/%y')
             # start_date, end_date = drparse(stocking_date_str) doesn't seem like drparse can handle this string
 
-            location = str(stocking_entry_cells[1].find(text=True).string).strip()
-            county = str(stocking_entry_cells[2].string).strip()
+            print(f"{start_date=} {end_date=}")
+
+            location = str(stocking_entry_cells[3].find(text=True).string).strip()
+            county = str(stocking_entry_cells[4].string).strip()
 
             if location + "_" + county in dfg_aliases:
                 location_key = dfg_aliases[location + "_" + county]
             else:
                 location_key = f"{location} ({county})"
 
-            species = str(stocking_entry_cells[3].string).strip()
+            species = str(stocking_entry_cells[5].string).strip()
                 
             stocking_data.append({"start_date": start_date, "end_date": end_date, "location": location_key, "amount": -1, "source": "DFG", "species": species})
         
