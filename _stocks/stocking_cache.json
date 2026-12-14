@@ -1,50 +1,130 @@
 [
   {
-    "start_date": "2026-11-04T00:00:00",
-    "end_date": "2026-11-04T00:00:00",
+    "start_date": "2026-12-02T00:00:00",
+    "end_date": "2026-12-02T00:00:00",
     "location": "los-vaqueros",
     "amount": 1000,
     "source": "CCWD",
     "species": "trout"
   },
   {
-    "start_date": "2026-10-27T00:00:00",
-    "end_date": "2026-10-27T00:00:00",
+    "start_date": "2026-11-30T00:00:00",
+    "end_date": "2026-12-04T00:00:00",
+    "location": "Lake Del Valle (Alameda)",
+    "amount": 800,
+    "source": "EBRPD",
+    "species": "Mt. Lassen Trout"
+  },
+  {
+    "start_date": "2026-11-30T00:00:00",
+    "end_date": "2026-12-04T00:00:00",
+    "location": "Lake Chabot (Alameda)",
+    "amount": 800,
+    "source": "EBRPD",
+    "species": "Mt. Lassen Trout"
+  },
+  {
+    "start_date": "2026-11-30T00:00:00",
+    "end_date": "2026-12-04T00:00:00",
+    "location": "shadowcliffs",
+    "amount": 800,
+    "source": "EBRPD",
+    "species": "Mt. Lassen Trout"
+  },
+  {
+    "start_date": "2026-11-30T00:00:00",
+    "end_date": "2026-12-04T00:00:00",
+    "location": "quarry-lakes",
+    "amount": 1800,
+    "source": "EBRPD",
+    "species": "Mt. Lassen Trout"
+  },
+  {
+    "start_date": "2026-11-23T00:00:00",
+    "end_date": "2026-11-27T00:00:00",
+    "location": "Lake Del Valle (Alameda)",
+    "amount": 750,
+    "source": "EBRPD",
+    "species": "Mt. Lassen Trout"
+  },
+  {
+    "start_date": "2026-11-23T00:00:00",
+    "end_date": "2026-11-27T00:00:00",
+    "location": "Lake Del Valle (Alameda)",
+    "amount": 250,
+    "source": "EBRPD",
+    "species": "Lightning Trout"
+  },
+  {
+    "start_date": "2026-11-23T00:00:00",
+    "end_date": "2026-11-27T00:00:00",
+    "location": "shadowcliffs",
+    "amount": 750,
+    "source": "EBRPD",
+    "species": "Mt. Lassen Trout"
+  },
+  {
+    "start_date": "2026-11-23T00:00:00",
+    "end_date": "2026-11-27T00:00:00",
+    "location": "shadowcliffs",
+    "amount": 250,
+    "source": "EBRPD",
+    "species": "Lightning Trout"
+  },
+  {
+    "start_date": "2026-11-23T00:00:00",
+    "end_date": "2026-11-27T00:00:00",
+    "location": "quarry-lakes",
+    "amount": 1000,
+    "source": "EBRPD",
+    "species": "Mt. Lassen Trout"
+  },
+  {
+    "start_date": "2026-11-23T00:00:00",
+    "end_date": "2026-11-27T00:00:00",
+    "location": "Lake Temescal (Alameda)",
+    "amount": 1000,
+    "source": "EBRPD",
+    "species": "Mt. Lassen Trout"
+  },
+  {
+    "start_date": "2026-11-18T00:00:00",
+    "end_date": "2026-11-18T00:00:00",
     "location": "los-vaqueros",
     "amount": 2000,
     "source": "CCWD",
     "species": "trout"
   },
   {
-    "start_date": "2026-10-26T00:00:00",
-    "end_date": "2026-10-30T00:00:00",
+    "start_date": "2026-11-16T00:00:00",
+    "end_date": "2026-11-20T00:00:00",
     "location": "Lake Del Valle (Alameda)",
-    "amount": 1000,
+    "amount": 250,
     "source": "EBRPD",
-    "species": "Mt. Lassen Trout"
+    "species": "Lightning Trout"
   },
   {
-    "start_date": "2026-10-26T00:00:00",
-    "end_date": "2026-10-30T00:00:00",
+    "start_date": "2026-11-16T00:00:00",
+    "end_date": "2026-11-20T00:00:00",
     "location": "Lake Chabot (Alameda)",
-    "amount": 1000,
+    "amount": 250,
     "source": "EBRPD",
-    "species": "Mt. Lassen Trout"
+    "species": "Lightning Trout"
   },
   {
-    "start_date": "2026-10-26T00:00:00",
-    "end_date": "2026-10-30T00:00:00",
-    "location": "shadowcliffs",
-    "amount": 1000,
-    "source": "EBRPD",
-    "species": "Mt. Lassen Trout"
-  },
-  {
-    "start_date": "2026-10-26T00:00:00",
-    "end_date": "2026-10-30T00:00:00",
+    "start_date": "2026-11-16T00:00:00",
+    "end_date": "2026-11-20T00:00:00",
     "location": "quarry-lakes",
-    "amount": 1000,
+    "amount": 250,
     "source": "EBRPD",
-    "species": "Mt. Lassen Trout"
+    "species": "Lightning Trout"
+  },
+  {
+    "start_date": "2026-11-16T00:00:00",
+    "end_date": "2026-11-20T00:00:00",
+    "location": "Lake Temescal (Alameda)",
+    "amount": 250,
+    "source": "EBRPD",
+    "species": "Lightning Trout"
   }
 ]
