@@ -1,5 +1,61 @@
 [
   {
+    "start_date": "2026-12-13T00:00:00",
+    "end_date": "2026-12-19T00:00:00",
+    "location": "Merced Lake North (San Francisco)",
+    "amount": -1,
+    "source": "DFG",
+    "species": "Rainbow Trout"
+  },
+  {
+    "start_date": "2026-12-13T00:00:00",
+    "end_date": "2026-12-19T00:00:00",
+    "location": "quarry-lakes",
+    "amount": -1,
+    "source": "DFG",
+    "species": "Rainbow Trout"
+  },
+  {
+    "start_date": "2026-12-13T00:00:00",
+    "end_date": "2026-12-19T00:00:00",
+    "location": "Hidden Valley Pond (Contra Costa)",
+    "amount": -1,
+    "source": "DFG",
+    "species": "Rainbow Trout"
+  },
+  {
+    "start_date": "2026-12-06T00:00:00",
+    "end_date": "2026-12-12T00:00:00",
+    "location": "Folsom Lake (El Dorado, Placer, Sacramento)",
+    "amount": -1,
+    "source": "DFG",
+    "species": "Rainbow Trout"
+  },
+  {
+    "start_date": "2026-12-06T00:00:00",
+    "end_date": "2026-12-12T00:00:00",
+    "location": "Ralphine Lake (Sonoma)",
+    "amount": -1,
+    "source": "DFG",
+    "species": "Rainbow Trout"
+  },
+  {
+    "start_date": "2026-12-06T00:00:00",
+    "end_date": "2026-12-12T00:00:00",
+    "location": "Lakeshore Park Pond (Alameda)",
+    "amount": -1,
+    "source": "DFG",
+    "species": "Rainbow Trout"
+  },
+  {
+    "start_date": "2026-12-06T00:00:00",
+    "end_date": "2026-12-12T00:00:00",
+    "location": "Scottsdale Pond (Marin)",
+    "amount": -1,
+    "source": "DFG",
+    "species": "Rainbow Trout"
+  },
+  {
     "start_date": "2026-12-02T00:00:00",
     "end_date": "2026-12-02T00:00:00",
     "location": "los-vaqueros",
@@ -38,6 +94,30 @@
     "amount": 1800,
     "source": "EBRPD",
     "species": "Mt. Lassen Trout"
+  },
+  {
+    "start_date": "2026-11-29T00:00:00",
+    "end_date": "2026-12-05T00:00:00",
+    "location": "Hagan Community Park Pond (Sacramento)",
+    "amount": -1,
+    "source": "DFG",
+    "species": "Rainbow Trout"
+  },
+  {
+    "start_date": "2026-11-29T00:00:00",
+    "end_date": "2026-12-05T00:00:00",
+    "location": "Southside Park Pond (Sacramento)",
+    "amount": -1,
+    "source": "DFG",
+    "species": "Rainbow Trout"
+  },
+  {
+    "start_date": "2026-11-29T00:00:00",
+    "end_date": "2026-12-05T00:00:00",
+    "location": "Howe Community Park Lake (Sacramento)",
+    "amount": -1,
+    "source": "DFG",
+    "species": "Rainbow Trout"
   },
   {
     "start_date": "2026-11-23T00:00:00",
@@ -94,37 +174,5 @@
     "amount": 2000,
     "source": "CCWD",
     "species": "trout"
-  },
-  {
-    "start_date": "2026-11-16T00:00:00",
-    "end_date": "2026-11-20T00:00:00",
-    "location": "Lake Del Valle (Alameda)",
-    "amount": 250,
-    "source": "EBRPD",
-    "species": "Lightning Trout"
-  },
-  {
-    "start_date": "2026-11-16T00:00:00",
-    "end_date": "2026-11-20T00:00:00",
-    "location": "Lake Chabot (Alameda)",
-    "amount": 250,
-    "source": "EBRPD",
-    "species": "Lightning Trout"
-  },
-  {
-    "start_date": "2026-11-16T00:00:00",
-    "end_date": "2026-11-20T00:00:00",
-    "location": "quarry-lakes",
-    "amount": 250,
-    "source": "EBRPD",
-    "species": "Lightning Trout"
-  },
-  {
-    "start_date": "2026-11-16T00:00:00",
-    "end_date": "2026-11-20T00:00:00",
-    "location": "Lake Temescal (Alameda)",
-    "amount": 250,
-    "source": "EBRPD",
-    "species": "Lightning Trout"
   }
 ]
