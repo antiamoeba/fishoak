@@ -105,7 +105,7 @@ def get_dfg(curl=False):
     with open(os.path.join(rel_path, "dfg_aliases.json"), "r") as f:
         dfg_aliases = json.load(f)
 
-    url = "https://nrm.dfg.ca.gov/fishplants/publicplantsearch?Params.Regions=R3&Params.Counties=1&Params.Counties=7&Params.Counties=21&Params.Counties=28&Params.Counties=34&Params.Counties=38&Params.Counties=39&Params.Counties=41&Params.Counties=43&Params.Counties=44&Params.Counties=48&Params.Counties=49&Params.Counties=57&RegionCountyMappings=&Params.PlantTimeFrame=1&Params.StartDate=&Params.EndDate=&submit=Search"
+    url = "https://nrm.dfg.ca.gov/fishplants/publicplantsearch?Params.Regions=R3&Params.Counties=1&Params.Counties=7&Params.Counties=21&Params.Counties=28&Params.Counties=34&Params.Counties=38&Params.Counties=39&Params.Counties=41&Params.Counties=43&Params.Counties=44&Params.Counties=48&Params.Counties=49&Params.Counties=57&RegionCountyMappings=&Params.StartDate=&Params.EndDate=&submit=Search"
     if curl:
         # The command and its arguments should be passed as a list for safety
         command = f"curl \"{url}\""
@@ -138,7 +138,6 @@ def get_dfg(curl=False):
     if stocking_table:
         stocking_entries = stocking_table.tbody.find_all("tr")
         stocking_data = []
-        print(f"{stocking_entries=}")
         for stocking_entry in stocking_entries:
             stocking_entry_cells = stocking_entry.find_all("td")
             stocking_date_str = str(stocking_entry_cells[0].string).strip()
