@@ -24,12 +24,20 @@
     "species": "Mt. Lassen Trout"
   },
   {
-    "start_date": "2026-12-14T00:00:00",
-    "end_date": "2026-12-18T00:00:00",
-    "location": "Contra Loma*",
-    "amount": 1000,
-    "source": "EBRPD",
-    "species": "Mt. Lassen Trout"
+    "start_date": "2026-12-13T00:00:00",
+    "end_date": "2026-12-19T00:00:00",
+    "location": "Mather Lake (Sacramento)",
+    "amount": -1,
+    "source": "DFG",
+    "species": "Rainbow Trout"
+  },
+  {
+    "start_date": "2026-12-13T00:00:00",
+    "end_date": "2026-12-19T00:00:00",
+    "location": "Rancho Seco Lake (Sacramento)",
+    "amount": -1,
+    "source": "DFG",
+    "species": "Rainbow Trout"
   },
   {
     "start_date": "2026-12-13T00:00:00",
