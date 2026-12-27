@@ -1,5 +1,13 @@
 [
   {
+    "start_date": "2027-01-10T00:00:00",
+    "end_date": "2027-01-16T00:00:00",
+    "location": "Lake Berryessa (Napa)",
+    "amount": -1,
+    "source": "DFG",
+    "species": "Rainbow Trout"
+  },
+  {
     "start_date": "2026-12-14T00:00:00",
     "end_date": "2026-12-18T00:00:00",
     "location": "Lake Del Valle (Alameda)",
