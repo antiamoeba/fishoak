@@ -142,29 +142,5 @@
     "amount": 1800,
     "source": "EBRPD",
     "species": "Mt. Lassen Trout"
-  },
-  {
-    "start_date": "2026-11-29T00:00:00",
-    "end_date": "2026-12-05T00:00:00",
-    "location": "Hagan Community Park Pond (Sacramento)",
-    "amount": -1,
-    "source": "DFG",
-    "species": "Rainbow Trout"
-  },
-  {
-    "start_date": "2026-11-29T00:00:00",
-    "end_date": "2026-12-05T00:00:00",
-    "location": "Southside Park Pond (Sacramento)",
-    "amount": -1,
-    "source": "DFG",
-    "species": "Rainbow Trout"
-  },
-  {
-    "start_date": "2026-11-29T00:00:00",
-    "end_date": "2026-12-05T00:00:00",
-    "location": "Howe Community Park Lake (Sacramento)",
-    "amount": -1,
-    "source": "DFG",
-    "species": "Rainbow Trout"
   }
 ]
