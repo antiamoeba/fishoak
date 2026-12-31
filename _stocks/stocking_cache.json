@@ -8,6 +8,14 @@
     "species": "Rainbow Trout"
   },
   {
+    "start_date": "2026-12-30T00:00:00",
+    "end_date": "2026-12-30T00:00:00",
+    "location": "los-vaqueros",
+    "amount": 2000,
+    "source": "CCWD",
+    "species": "trout"
+  },
+  {
     "start_date": "2026-12-14T00:00:00",
     "end_date": "2026-12-18T00:00:00",
     "location": "Lake Del Valle (Alameda)",
