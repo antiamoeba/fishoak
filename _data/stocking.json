@@ -1,5 +1,45 @@
 [
   {
+    "start_date": "2027-12-30T00:00:00",
+    "end_date": "2027-12-30T00:00:00",
+    "location": "los-vaqueros",
+    "amount": 2000,
+    "source": "CCWD",
+    "species": "trout"
+  },
+  {
+    "start_date": "2027-12-02T00:00:00",
+    "end_date": "2027-12-02T00:00:00",
+    "location": "los-vaqueros",
+    "amount": 1000,
+    "source": "CCWD",
+    "species": "trout"
+  },
+  {
+    "start_date": "2027-11-18T00:00:00",
+    "end_date": "2027-11-18T00:00:00",
+    "location": "los-vaqueros",
+    "amount": 2000,
+    "source": "CCWD",
+    "species": "trout"
+  },
+  {
+    "start_date": "2027-11-10T00:00:00",
+    "end_date": "2027-11-10T00:00:00",
+    "location": "los-vaqueros",
+    "amount": 1000,
+    "source": "CCWD",
+    "species": "trout"
+  },
+  {
+    "start_date": "2027-11-04T00:00:00",
+    "end_date": "2027-11-04T00:00:00",
+    "location": "los-vaqueros",
+    "amount": 1000,
+    "source": "CCWD",
+    "species": "trout"
+  },
+  {
     "start_date": "2027-01-10T00:00:00",
     "end_date": "2027-01-16T00:00:00",
     "location": "Lake Berryessa (Napa)",
@@ -8,12 +48,28 @@
     "species": "Rainbow Trout"
   },
   {
-    "start_date": "2026-12-30T00:00:00",
-    "end_date": "2026-12-30T00:00:00",
-    "location": "los-vaqueros",
-    "amount": 2000,
-    "source": "CCWD",
-    "species": "trout"
+    "start_date": "2026-12-28T00:00:00",
+    "end_date": "2027-01-01T00:00:00",
+    "location": "Lake Del Valle (Alameda)",
+    "amount": 398,
+    "source": "EBRPD",
+    "species": "Mt. Lassen Trout"
+  },
+  {
+    "start_date": "2026-12-28T00:00:00",
+    "end_date": "2027-01-01T00:00:00",
+    "location": "Lake Chabot (Alameda)",
+    "amount": 1000,
+    "source": "EBRPD",
+    "species": "Mt. Lassen Trout"
+  },
+  {
+    "start_date": "2026-12-28T00:00:00",
+    "end_date": "2027-01-01T00:00:00",
+    "location": "shadowcliffs",
+    "amount": 1000,
+    "source": "EBRPD",
+    "species": "Mt. Lassen Trout"
   },
   {
     "start_date": "2026-12-14T00:00:00",
@@ -110,13 +166,5 @@
     "amount": -1,
     "source": "DFG",
     "species": "Rainbow Trout"
-  },
-  {
-    "start_date": "2026-12-02T00:00:00",
-    "end_date": "2026-12-02T00:00:00",
-    "location": "los-vaqueros",
-    "amount": 1000,
-    "source": "CCWD",
-    "species": "trout"
   }
 ]
